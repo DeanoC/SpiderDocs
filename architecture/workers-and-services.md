@@ -49,23 +49,19 @@ Services under `/services/*` are shared workspace contract surfaces, not private
 
 The default workspace binds focus on:
 
-- workspace and package discovery
+- workspace discovery
 - mounts management
 - agent home allocation
 - worker registration
-- session-scoped chat and jobs
+- local terminal, git, and code search
+- shared library topics
 - event delivery
 
 The GitHub-oriented template adds workflow and developer services such as:
 
-- `git`
 - `github_pr`
 - `missions`
 - `pr_review`
-- `terminal`
-- `library`
-- `search_code`
-- `web_search`
 
 ## Service Contract Shape
 
