@@ -87,7 +87,7 @@ Once SpiderMonkey starts successfully, it will typically:
 - claim an agent home through `/services/home`
 - register itself through `/services/workers`
 - project worker-private `memory` and `sub_brains` surfaces under `/nodes/<worker_id>/venoms/*`
-- begin consuming jobs and workspace state through the mounted contract
+- use the mounted core services under `/services/*`, especially `terminal`, `git`, `search_code`, `library`, and `events`
 
 ## Next Steps
 

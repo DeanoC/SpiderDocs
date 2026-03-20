@@ -10,15 +10,16 @@ Workspace-bound service aliases. Workers should prefer these paths first because
 
 Common built-in bindings include:
 
-- `/services/venom_packages`
 - `/services/mounts`
 - `/services/home`
 - `/services/workers`
-- `/services/chat`
-- `/services/jobs`
+- `/services/terminal`
+- `/services/git`
+- `/services/search_code`
+- `/services/library`
 - `/services/events`
 
-Template-specific workspaces may also bind services such as `git`, `github_pr`, `missions`, `pr_review`, `terminal`, `library`, `search_code`, and `web_search`.
+Template-specific workspaces may also bind services such as `github_pr`, `missions`, and `pr_review`.
 
 ### `/nodes`
 
